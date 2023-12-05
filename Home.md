@@ -1,3 +1,3 @@
-Welcome to the polydash wiki!
+Our UML Diagram:
 
-[View our UML Diagram](https://app.diagrams.net/#G15UCtDKmA22PsPsJbro4n9IDtM2VkgIbE)
+![PolyDash UML.drawio.png](https://github.com/gartpr/polydash/blob/master/docs/PolyDash%20UML.drawio.png)
